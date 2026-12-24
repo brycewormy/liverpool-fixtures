@@ -2,7 +2,8 @@
 """build one .ics per competition from fixtures.json.
 
 titles are lowercase "home vs. away", events are exactly 2 hours,
-times are converted from uk local time to utc, and nothing else is added.
+times are converted from uk local time to america/phoenix (his time zone,
+so apple calendar shows no second time zone), and nothing else is added.
 fixtures with status "confirmed" or "provisional" (league placeholder time)
 are published; "cancelled" ones are dropped.
 """
@@ -13,6 +14,19 @@ from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent
 UK = ZoneInfo("Europe/London")
+LOCAL_TZ = "America/Phoenix"  # his time zone: events are written in it so apple calendar shows one time only
+LOCAL = ZoneInfo(LOCAL_TZ)
+VTIMEZONE = [
+    "BEGIN:VTIMEZONE",
+    f"TZID:{LOCAL_TZ}",
+    "BEGIN:STANDARD",
+    "DTSTART:19700101T000000",
+    "TZOFFSETFROM:-0700",
+    "TZOFFSETTO:-0700",
+    "TZNAME:MST",
+    "END:STANDARD",
+    "END:VTIMEZONE",
+]
 
 
 def title(f):
@@ -43,6 +57,10 @@ def utc(dt):
     return dt.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
 
+def local(dt):
+    return dt.astimezone(LOCAL).strftime("%Y%m%dT%H%M%S")
+
+
 def build():
     data = json.loads((ROOT / "fixtures.json").read_text(encoding="utf-8"))
     out_dir = ROOT / "calendars"
@@ -57,6 +75,8 @@ def build():
             f"X-WR-CALNAME:{esc(cal['name'])}",
             "REFRESH-INTERVAL;VALUE=DURATION:PT6H",
             "X-PUBLISHED-TTL:PT6H",
+            f"X-WR-TIMEZONE:{LOCAL_TZ}",
+            *VTIMEZONE,
         ]
         fixtures = sorted(
             (f for f in data["fixtures"] if f["comp"] == key and f.get("status") != "cancelled"),
@@ -69,8 +89,8 @@ def build():
                 "BEGIN:VEVENT",
                 f"UID:{f['id']}@liverpool-fixtures",
                 f"DTSTAMP:{utc(stamp)}",
-                f"DTSTART:{utc(start)}",
-                f"DTEND:{utc(start + timedelta(hours=2))}",
+                f"DTSTART;TZID={LOCAL_TZ}:{local(start)}",
+                f"DTEND;TZID={LOCAL_TZ}:{local(start + timedelta(hours=2))}",
                 f"SUMMARY:{esc(title(f))}",
                 "END:VEVENT",
             ]
