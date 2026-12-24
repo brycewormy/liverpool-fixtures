@@ -29,6 +29,1256 @@
   },
   "fixtures": [
     {
+      "id": "fr-2024-07-19-preston",
+      "comp": "fr",
+      "opponent": "preston",
+      "venue": "h",
+      "date": "2024-07-19",
+      "time_uk": "16:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2024-07-27-real-betis",
+      "comp": "fr",
+      "opponent": "real betis",
+      "venue": "h",
+      "date": "2024-07-27",
+      "time_uk": "00:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2024-08-01-arsenal",
+      "comp": "fr",
+      "opponent": "arsenal",
+      "venue": "h",
+      "date": "2024-08-01",
+      "time_uk": "00:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2024-08-04-man-united",
+      "comp": "fr",
+      "opponent": "man united",
+      "venue": "a",
+      "date": "2024-08-04",
+      "time_uk": "00:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2024-08-11-sevilla",
+      "comp": "fr",
+      "opponent": "sevilla",
+      "venue": "h",
+      "date": "2024-08-11",
+      "time_uk": "12:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2024-08-11-las-palmas",
+      "comp": "fr",
+      "opponent": "las palmas",
+      "venue": "h",
+      "date": "2024-08-11",
+      "time_uk": "17:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-08-17-ipswich",
+      "comp": "pl",
+      "opponent": "ipswich",
+      "venue": "a",
+      "date": "2024-08-17",
+      "time_uk": "12:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-08-25-brentford",
+      "comp": "pl",
+      "opponent": "brentford",
+      "venue": "h",
+      "date": "2024-08-25",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-09-01-man-united",
+      "comp": "pl",
+      "opponent": "man united",
+      "venue": "a",
+      "date": "2024-09-01",
+      "time_uk": "16:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-09-14-nottm-forest",
+      "comp": "pl",
+      "opponent": "nott’m forest",
+      "venue": "h",
+      "date": "2024-09-14",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2024-09-17-ac-milan",
+      "comp": "cl",
+      "opponent": "ac milan",
+      "venue": "a",
+      "date": "2024-09-17",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-09-21-bournemouth",
+      "comp": "pl",
+      "opponent": "bournemouth",
+      "venue": "h",
+      "date": "2024-09-21",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "efl-2024-09-25-west-ham",
+      "comp": "efl",
+      "opponent": "west ham",
+      "venue": "h",
+      "date": "2024-09-25",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-09-28-wolves",
+      "comp": "pl",
+      "opponent": "wolves",
+      "venue": "a",
+      "date": "2024-09-28",
+      "time_uk": "17:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2024-10-02-bologna",
+      "comp": "cl",
+      "opponent": "bologna",
+      "venue": "h",
+      "date": "2024-10-02",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-10-05-crystal-palace",
+      "comp": "pl",
+      "opponent": "crystal palace",
+      "venue": "a",
+      "date": "2024-10-05",
+      "time_uk": "12:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-10-20-chelsea",
+      "comp": "pl",
+      "opponent": "chelsea",
+      "venue": "h",
+      "date": "2024-10-20",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2024-10-23-rb-leipzig",
+      "comp": "cl",
+      "opponent": "rb leipzig",
+      "venue": "a",
+      "date": "2024-10-23",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-10-27-arsenal",
+      "comp": "pl",
+      "opponent": "arsenal",
+      "venue": "a",
+      "date": "2024-10-27",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "efl-2024-10-30-brighton",
+      "comp": "efl",
+      "opponent": "brighton",
+      "venue": "a",
+      "date": "2024-10-30",
+      "time_uk": "19:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-11-02-brighton",
+      "comp": "pl",
+      "opponent": "brighton",
+      "venue": "h",
+      "date": "2024-11-02",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2024-11-05-leverkusen",
+      "comp": "cl",
+      "opponent": "leverkusen",
+      "venue": "h",
+      "date": "2024-11-05",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-11-09-aston-villa",
+      "comp": "pl",
+      "opponent": "aston villa",
+      "venue": "h",
+      "date": "2024-11-09",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-11-24-southampton",
+      "comp": "pl",
+      "opponent": "southampton",
+      "venue": "a",
+      "date": "2024-11-24",
+      "time_uk": "14:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2024-11-27-real-madrid",
+      "comp": "cl",
+      "opponent": "real madrid",
+      "venue": "h",
+      "date": "2024-11-27",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-12-01-man-city",
+      "comp": "pl",
+      "opponent": "man city",
+      "venue": "h",
+      "date": "2024-12-01",
+      "time_uk": "16:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-12-04-newcastle",
+      "comp": "pl",
+      "opponent": "newcastle",
+      "venue": "a",
+      "date": "2024-12-04",
+      "time_uk": "19:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2024-12-10-girona",
+      "comp": "cl",
+      "opponent": "girona",
+      "venue": "a",
+      "date": "2024-12-10",
+      "time_uk": "17:45",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-12-14-fulham",
+      "comp": "pl",
+      "opponent": "fulham",
+      "venue": "h",
+      "date": "2024-12-14",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "efl-2024-12-18-southampton",
+      "comp": "efl",
+      "opponent": "southampton",
+      "venue": "a",
+      "date": "2024-12-18",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-12-22-tottenham",
+      "comp": "pl",
+      "opponent": "tottenham",
+      "venue": "a",
+      "date": "2024-12-22",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-12-26-leicester",
+      "comp": "pl",
+      "opponent": "leicester",
+      "venue": "h",
+      "date": "2024-12-26",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2024-12-29-west-ham",
+      "comp": "pl",
+      "opponent": "west ham",
+      "venue": "a",
+      "date": "2024-12-29",
+      "time_uk": "17:15",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-01-05-man-united",
+      "comp": "pl",
+      "opponent": "man united",
+      "venue": "h",
+      "date": "2025-01-05",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "efl-2025-01-08-tottenham",
+      "comp": "efl",
+      "opponent": "tottenham",
+      "venue": "a",
+      "date": "2025-01-08",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fa-2025-01-11-accrington",
+      "comp": "fa",
+      "opponent": "accrington",
+      "venue": "h",
+      "date": "2025-01-11",
+      "time_uk": "12:15",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-01-14-nottm-forest",
+      "comp": "pl",
+      "opponent": "nott’m forest",
+      "venue": "a",
+      "date": "2025-01-14",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-01-18-brentford",
+      "comp": "pl",
+      "opponent": "brentford",
+      "venue": "a",
+      "date": "2025-01-18",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-01-21-lille",
+      "comp": "cl",
+      "opponent": "lille",
+      "venue": "h",
+      "date": "2025-01-21",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-01-25-ipswich",
+      "comp": "pl",
+      "opponent": "ipswich",
+      "venue": "h",
+      "date": "2025-01-25",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-01-29-psv-eindhoven",
+      "comp": "cl",
+      "opponent": "psv eindhoven",
+      "venue": "a",
+      "date": "2025-01-29",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-02-01-bournemouth",
+      "comp": "pl",
+      "opponent": "bournemouth",
+      "venue": "a",
+      "date": "2025-02-01",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "efl-2025-02-06-tottenham",
+      "comp": "efl",
+      "opponent": "tottenham",
+      "venue": "h",
+      "date": "2025-02-06",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fa-2025-02-09-plymouth",
+      "comp": "fa",
+      "opponent": "plymouth",
+      "venue": "a",
+      "date": "2025-02-09",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-02-12-everton",
+      "comp": "pl",
+      "opponent": "everton",
+      "venue": "a",
+      "date": "2025-02-12",
+      "time_uk": "19:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-02-16-wolves",
+      "comp": "pl",
+      "opponent": "wolves",
+      "venue": "h",
+      "date": "2025-02-16",
+      "time_uk": "14:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-02-19-aston-villa",
+      "comp": "pl",
+      "opponent": "aston villa",
+      "venue": "a",
+      "date": "2025-02-19",
+      "time_uk": "19:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-02-23-man-city",
+      "comp": "pl",
+      "opponent": "man city",
+      "venue": "a",
+      "date": "2025-02-23",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-02-26-newcastle",
+      "comp": "pl",
+      "opponent": "newcastle",
+      "venue": "h",
+      "date": "2025-02-26",
+      "time_uk": "20:15",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-03-05-psg",
+      "comp": "cl",
+      "opponent": "psg",
+      "venue": "a",
+      "date": "2025-03-05",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-03-08-southampton",
+      "comp": "pl",
+      "opponent": "southampton",
+      "venue": "h",
+      "date": "2025-03-08",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-03-11-psg",
+      "comp": "cl",
+      "opponent": "psg",
+      "venue": "h",
+      "date": "2025-03-11",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "efl-2025-03-16-newcastle",
+      "comp": "efl",
+      "opponent": "newcastle",
+      "venue": "h",
+      "date": "2025-03-16",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-04-02-everton",
+      "comp": "pl",
+      "opponent": "everton",
+      "venue": "h",
+      "date": "2025-04-02",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-04-06-fulham",
+      "comp": "pl",
+      "opponent": "fulham",
+      "venue": "a",
+      "date": "2025-04-06",
+      "time_uk": "14:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-04-13-west-ham",
+      "comp": "pl",
+      "opponent": "west ham",
+      "venue": "h",
+      "date": "2025-04-13",
+      "time_uk": "14:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-04-20-leicester",
+      "comp": "pl",
+      "opponent": "leicester",
+      "venue": "a",
+      "date": "2025-04-20",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-04-27-tottenham",
+      "comp": "pl",
+      "opponent": "tottenham",
+      "venue": "h",
+      "date": "2025-04-27",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-05-04-chelsea",
+      "comp": "pl",
+      "opponent": "chelsea",
+      "venue": "a",
+      "date": "2025-05-04",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-05-11-arsenal",
+      "comp": "pl",
+      "opponent": "arsenal",
+      "venue": "h",
+      "date": "2025-05-11",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-05-19-brighton",
+      "comp": "pl",
+      "opponent": "brighton",
+      "venue": "a",
+      "date": "2025-05-19",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-05-25-crystal-palace",
+      "comp": "pl",
+      "opponent": "crystal palace",
+      "venue": "h",
+      "date": "2025-05-25",
+      "time_uk": "16:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2025-07-13-preston",
+      "comp": "fr",
+      "opponent": "preston",
+      "venue": "a",
+      "date": "2025-07-13",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2025-07-20-stoke",
+      "comp": "fr",
+      "opponent": "stoke",
+      "venue": "h",
+      "date": "2025-07-20",
+      "time_uk": "12:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2025-07-26-ac-milan",
+      "comp": "fr",
+      "opponent": "ac milan",
+      "venue": "h",
+      "date": "2025-07-26",
+      "time_uk": "12:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2025-07-30-yokohama-f-marinos",
+      "comp": "fr",
+      "opponent": "yokohama f. marinos",
+      "venue": "a",
+      "date": "2025-07-30",
+      "time_uk": "11:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2025-08-04-athletic-club",
+      "comp": "fr",
+      "opponent": "athletic club",
+      "venue": "h",
+      "date": "2025-08-04",
+      "time_uk": "17:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fr-2025-08-04-athletic-club-2",
+      "comp": "fr",
+      "opponent": "athletic club",
+      "venue": "h",
+      "date": "2025-08-04",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cs-2025-08-10-crystal-palace",
+      "comp": "cs",
+      "opponent": "crystal palace",
+      "venue": "a",
+      "date": "2025-08-10",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-08-15-bournemouth",
+      "comp": "pl",
+      "opponent": "bournemouth",
+      "venue": "h",
+      "date": "2025-08-15",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-08-25-newcastle",
+      "comp": "pl",
+      "opponent": "newcastle",
+      "venue": "a",
+      "date": "2025-08-25",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-08-31-arsenal",
+      "comp": "pl",
+      "opponent": "arsenal",
+      "venue": "h",
+      "date": "2025-08-31",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-09-14-burnley",
+      "comp": "pl",
+      "opponent": "burnley",
+      "venue": "a",
+      "date": "2025-09-14",
+      "time_uk": "14:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-09-17-atletico-madrid",
+      "comp": "cl",
+      "opponent": "atletico madrid",
+      "venue": "h",
+      "date": "2025-09-17",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-09-20-everton",
+      "comp": "pl",
+      "opponent": "everton",
+      "venue": "h",
+      "date": "2025-09-20",
+      "time_uk": "12:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "efl-2025-09-23-southampton",
+      "comp": "efl",
+      "opponent": "southampton",
+      "venue": "h",
+      "date": "2025-09-23",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-09-27-crystal-palace",
+      "comp": "pl",
+      "opponent": "crystal palace",
+      "venue": "a",
+      "date": "2025-09-27",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-09-30-galatasaray",
+      "comp": "cl",
+      "opponent": "galatasaray",
+      "venue": "a",
+      "date": "2025-09-30",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-10-04-chelsea",
+      "comp": "pl",
+      "opponent": "chelsea",
+      "venue": "a",
+      "date": "2025-10-04",
+      "time_uk": "17:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-10-19-man-united",
+      "comp": "pl",
+      "opponent": "man united",
+      "venue": "h",
+      "date": "2025-10-19",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-10-22-frankfurt",
+      "comp": "cl",
+      "opponent": "frankfurt",
+      "venue": "a",
+      "date": "2025-10-22",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-10-25-brentford",
+      "comp": "pl",
+      "opponent": "brentford",
+      "venue": "a",
+      "date": "2025-10-25",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "efl-2025-10-29-crystal-palace",
+      "comp": "efl",
+      "opponent": "crystal palace",
+      "venue": "h",
+      "date": "2025-10-29",
+      "time_uk": "19:45",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-11-01-aston-villa",
+      "comp": "pl",
+      "opponent": "aston villa",
+      "venue": "h",
+      "date": "2025-11-01",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-11-04-real-madrid",
+      "comp": "cl",
+      "opponent": "real madrid",
+      "venue": "h",
+      "date": "2025-11-04",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-11-09-man-city",
+      "comp": "pl",
+      "opponent": "man city",
+      "venue": "a",
+      "date": "2025-11-09",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-11-22-nottm-forest",
+      "comp": "pl",
+      "opponent": "nott’m forest",
+      "venue": "h",
+      "date": "2025-11-22",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-11-26-psv-eindhoven",
+      "comp": "cl",
+      "opponent": "psv eindhoven",
+      "venue": "h",
+      "date": "2025-11-26",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-11-30-west-ham",
+      "comp": "pl",
+      "opponent": "west ham",
+      "venue": "a",
+      "date": "2025-11-30",
+      "time_uk": "14:05",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-12-03-sunderland",
+      "comp": "pl",
+      "opponent": "sunderland",
+      "venue": "h",
+      "date": "2025-12-03",
+      "time_uk": "20:15",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-12-06-leeds",
+      "comp": "pl",
+      "opponent": "leeds",
+      "venue": "a",
+      "date": "2025-12-06",
+      "time_uk": "17:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2025-12-09-inter",
+      "comp": "cl",
+      "opponent": "inter",
+      "venue": "a",
+      "date": "2025-12-09",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-12-13-brighton",
+      "comp": "pl",
+      "opponent": "brighton",
+      "venue": "h",
+      "date": "2025-12-13",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-12-20-tottenham",
+      "comp": "pl",
+      "opponent": "tottenham",
+      "venue": "a",
+      "date": "2025-12-20",
+      "time_uk": "17:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2025-12-27-wolves",
+      "comp": "pl",
+      "opponent": "wolves",
+      "venue": "h",
+      "date": "2025-12-27",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-01-01-leeds",
+      "comp": "pl",
+      "opponent": "leeds",
+      "venue": "h",
+      "date": "2026-01-01",
+      "time_uk": "17:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-01-04-fulham",
+      "comp": "pl",
+      "opponent": "fulham",
+      "venue": "a",
+      "date": "2026-01-04",
+      "time_uk": "15:15",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-01-08-arsenal",
+      "comp": "pl",
+      "opponent": "arsenal",
+      "venue": "a",
+      "date": "2026-01-08",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fa-2026-01-12-barnsley",
+      "comp": "fa",
+      "opponent": "barnsley",
+      "venue": "h",
+      "date": "2026-01-12",
+      "time_uk": "19:45",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-01-17-burnley",
+      "comp": "pl",
+      "opponent": "burnley",
+      "venue": "h",
+      "date": "2026-01-17",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2026-01-21-marseille",
+      "comp": "cl",
+      "opponent": "marseille",
+      "venue": "a",
+      "date": "2026-01-21",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-01-24-bournemouth",
+      "comp": "pl",
+      "opponent": "bournemouth",
+      "venue": "a",
+      "date": "2026-01-24",
+      "time_uk": "17:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2026-01-28-qarabag-fk",
+      "comp": "cl",
+      "opponent": "qarabag fk",
+      "venue": "h",
+      "date": "2026-01-28",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-01-31-newcastle",
+      "comp": "pl",
+      "opponent": "newcastle",
+      "venue": "h",
+      "date": "2026-01-31",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-02-08-man-city",
+      "comp": "pl",
+      "opponent": "man city",
+      "venue": "h",
+      "date": "2026-02-08",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-02-11-sunderland",
+      "comp": "pl",
+      "opponent": "sunderland",
+      "venue": "a",
+      "date": "2026-02-11",
+      "time_uk": "20:15",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fa-2026-02-14-brighton",
+      "comp": "fa",
+      "opponent": "brighton",
+      "venue": "h",
+      "date": "2026-02-14",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-02-22-nottm-forest",
+      "comp": "pl",
+      "opponent": "nott’m forest",
+      "venue": "a",
+      "date": "2026-02-22",
+      "time_uk": "14:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-02-28-west-ham",
+      "comp": "pl",
+      "opponent": "west ham",
+      "venue": "h",
+      "date": "2026-02-28",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-03-03-wolves",
+      "comp": "pl",
+      "opponent": "wolves",
+      "venue": "a",
+      "date": "2026-03-03",
+      "time_uk": "20:15",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fa-2026-03-06-wolves",
+      "comp": "fa",
+      "opponent": "wolves",
+      "venue": "a",
+      "date": "2026-03-06",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2026-03-10-galatasaray",
+      "comp": "cl",
+      "opponent": "galatasaray",
+      "venue": "a",
+      "date": "2026-03-10",
+      "time_uk": "17:45",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-03-15-tottenham",
+      "comp": "pl",
+      "opponent": "tottenham",
+      "venue": "h",
+      "date": "2026-03-15",
+      "time_uk": "16:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2026-03-18-galatasaray",
+      "comp": "cl",
+      "opponent": "galatasaray",
+      "venue": "h",
+      "date": "2026-03-18",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-03-21-brighton",
+      "comp": "pl",
+      "opponent": "brighton",
+      "venue": "a",
+      "date": "2026-03-21",
+      "time_uk": "12:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "fa-2026-04-04-man-city",
+      "comp": "fa",
+      "opponent": "man city",
+      "venue": "a",
+      "date": "2026-04-04",
+      "time_uk": "12:45",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2026-04-08-psg",
+      "comp": "cl",
+      "opponent": "psg",
+      "venue": "a",
+      "date": "2026-04-08",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-04-11-fulham",
+      "comp": "pl",
+      "opponent": "fulham",
+      "venue": "h",
+      "date": "2026-04-11",
+      "time_uk": "17:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "cl-2026-04-14-psg",
+      "comp": "cl",
+      "opponent": "psg",
+      "venue": "h",
+      "date": "2026-04-14",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-04-19-everton",
+      "comp": "pl",
+      "opponent": "everton",
+      "venue": "a",
+      "date": "2026-04-19",
+      "time_uk": "14:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-04-25-crystal-palace",
+      "comp": "pl",
+      "opponent": "crystal palace",
+      "venue": "h",
+      "date": "2026-04-25",
+      "time_uk": "15:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-05-03-man-united",
+      "comp": "pl",
+      "opponent": "man united",
+      "venue": "a",
+      "date": "2026-05-03",
+      "time_uk": "15:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-05-09-chelsea",
+      "comp": "pl",
+      "opponent": "chelsea",
+      "venue": "h",
+      "date": "2026-05-09",
+      "time_uk": "12:30",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-05-15-aston-villa",
+      "comp": "pl",
+      "opponent": "aston villa",
+      "venue": "a",
+      "date": "2026-05-15",
+      "time_uk": "20:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
+      "id": "pl-2026-05-24-brentford",
+      "comp": "pl",
+      "opponent": "brentford",
+      "venue": "h",
+      "date": "2026-05-24",
+      "time_uk": "16:00",
+      "status": "confirmed",
+      "updated": "2026-12-24"
+    },
+    {
       "id": "fr-2026-sunderland",
       "comp": "fr",
       "opponent": "sunderland",
